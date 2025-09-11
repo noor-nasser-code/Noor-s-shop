@@ -1,4 +1,6 @@
 body{
+    display:flex;
+    flex-direction: column;
     text-align: center;
     background-color: pink;
 }
@@ -42,3 +44,4 @@ body{
             display: flex;
         }
     }
+
